@@ -1,8 +1,8 @@
 # Ground to Orbit
 
 [![make.fun Best Arcade Game](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
-[![Rank](https://make.fun/badge/best-arcade-game-20261201-2000/phil-on1407/gound-to-orbit/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
-[![Reward](https://make.fun/badge/best-arcade-game-20261201-2000/phil-on1407/gound-to-orbit/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![Rank](https://make.fun/badge/best-arcade-game-20261201-2000/phil-on1407/ground-to-orbit/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![Reward](https://make.fun/badge/best-arcade-game-20261201-2000/phil-on1407/ground-to-orbit/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
 
 An offline-first 2.5D arcade tower-stacking game built for the [make.fun Best Arcade Game bounty](https://make.fun/bounty/best-arcade-game-20261201-2000).
 
